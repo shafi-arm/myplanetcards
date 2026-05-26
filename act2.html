@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My planet cards</title>
+</head>
+<body>
+    <h1>My planet cards</h1>
+    <button onclick="showPlanets()">Show Planets!</button>
+    
+    <div class="cards">
+        <div id="card1"></div>
+        <div id="card2"></div>
+        <div id="card3"></div>
+    </div>
+
+    <script>
+        class planet {
+            constructor(name,fact){
+                this.name = name;
+                this.fact = fact;
+            }
+
+            describe(){
+                return this.name + ":" + this.fact;
+            }
+        }
+
+        function showPlanets(){
+            let p1 = new planet("Earth" , "The only planet with life");
+            let p2 = new planet("Mars" , "The closet to Earth");
+            let p3 = new planet("Wednesday" , "The biggest planet in the solar system");
+
+            document.getElementById("card1").innerHTML = ""
+        }
+    </script>
+</body>
+</html>
